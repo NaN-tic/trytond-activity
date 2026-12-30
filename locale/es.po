@@ -345,3 +345,27 @@ msgstr "Referencia actividad"
 msgctxt "view:activity.type:"
 msgid "Activity Type"
 msgstr "Tipo actividad"
+
+msgctxt "model:activity.activity,string:"
+msgid "Activity"
+msgstr "Actividad"
+
+msgctxt "model:activity.calendar.context,string:"
+msgid "Activity Calendar Context"
+msgstr "Contexto del calendario de actividades"
+
+msgctxt "model:activity.configuration,string:"
+msgid "Activity Configuration"
+msgstr "Configuración de actividades"
+
+msgctxt "model:activity.configuration.sequence,string:"
+msgid "Activity Configuration Sequence"
+msgstr "Configuración de las secuencias de actividades"
+
+msgctxt "model:activity.reference,string:"
+msgid "Activity Reference"
+msgstr "Referencia actividad"
+
+msgctxt "model:activity.type,string:"
+msgid "Activity Type"
+msgstr "Tipo actividad"
